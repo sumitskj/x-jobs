@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Job Inbox (local)",
+  "version": "1.0.0",
+  "description": "Save job posts you select while browsing; data stays in your browser.",
+  "permissions": ["activeTab", "storage", "downloads", "commands"],
+  "action": { "default_popup": "popup.html", "default_title": "Job Inbox" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [{
+    "matches": ["https://x.com/*", "https://twitter.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
+  "commands": {
+    "save-selection": {
+      "suggested_key": { "default": "Ctrl+Shift+J", "mac": "Command+Shift+J" },
+      "description": "Save selected X post to Job Inbox"
+    },
+    "toggle-auto-collector": {
+      "description": "Start or stop the visible-feed job collector"
+    }
+  }
+}

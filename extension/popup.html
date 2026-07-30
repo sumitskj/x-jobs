@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Job Inbox</h1>
+      <span id="count"></span>
+    </header>
+    <button id="save" class="primary">Save selected post</button>
+    <button id="collect" class="collector">Start auto-collector</button>
+    <p id="status">Select a post's text on X, then save it.</p>
+    <div class="actions">
+      <button id="export">Export CSV</button
+      ><button id="clear">Clear all</button>
+    </div>
+    <main id="jobs"></main>
+    <script src="popup.js"></script>
+  </body>
+</html>

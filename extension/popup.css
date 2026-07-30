@@ -1,0 +1,103 @@
+body {
+    font: 13px system-ui, sans-serif;
+    width: 360px;
+    margin: 0;
+    color: #172033;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px 8px;
+}
+
+h1 {
+    font-size: 18px;
+    margin: 0;
+}
+
+#count {
+    color: #667085;
+}
+
+button {
+    border: 1px solid #cbd5e1;
+    background: white;
+    border-radius: 7px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.primary {
+    background: #0969da;
+    border-color: #0969da;
+    color: white;
+    margin: 0 16px;
+    width: calc(100% - 32px);
+}
+
+.collector {
+    background: #147d64;
+    border-color: #147d64;
+    color: white;
+    margin: 8px 16px 0;
+    width: calc(100% - 32px);
+}
+
+.collector.running {
+    background: #b42318;
+    border-color: #b42318;
+}
+
+#status {
+    color: #667085;
+    margin: 9px 16px;
+    min-height: 16px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    margin: 0 16px 10px;
+}
+
+main {
+    max-height: 370px;
+    overflow: auto;
+    border-top: 1px solid #e5e7eb;
+}
+
+.job {
+    padding: 11px 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.meta {
+    color: #667085;
+    margin: 4px 0;
+}
+
+.tag {
+    background: #e0efff;
+    color: #0759ad;
+    border-radius: 99px;
+    padding: 2px 6px;
+    font-size: 11px;
+}
+
+.text {
+    white-space: pre-wrap;
+    line-height: 1.35;
+}
+
+.job a {
+    color: #0969da;
+}
+
+.remove {
+    float: right;
+    padding: 2px 5px;
+    border: 0;
+    color: #b42318;
+}
