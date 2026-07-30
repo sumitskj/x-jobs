@@ -32,7 +32,6 @@ export async function saveHiringPost(row, reason) {
         post_url: row.post_url || null,
         application_url: row.application_url || null,
         post_text: row.text || "",
-        is_hiring: true,
         llm_reason: reason || "",
       },
       { onConflict: "post_url" }
